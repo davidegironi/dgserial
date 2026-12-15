@@ -67,7 +67,7 @@ namespace DG.Serial.Test
 
             serial = new DGSerial(_portName1, _baudRate1);
 
-            Assert.IsTrue(serial.Open());
+            Assert.That(serial.Open(), Is.EqualTo(true));
 
             serial.Close();
         }
@@ -77,11 +77,11 @@ namespace DG.Serial.Test
         {
             DGSerial serial = new DGSerial(_portName1, _baudRate1);
 
-            Assert.IsFalse(serial.Close());
+            Assert.That(serial.Close(), Is.EqualTo(false));
 
             serial.Open();
 
-            Assert.IsTrue(serial.Close());
+            Assert.That(serial.Close(), Is.EqualTo(true));
         }
 
         void WriteBytes_DataReceived(object sender, SerialDataReceivedEventArgs e)
@@ -102,7 +102,7 @@ namespace DG.Serial.Test
             serial2.AttachDataReceived(WriteBytes_DataReceived);
 
             byte[] buffertx = DGSerialHelper.StringToBytes("Test1");
-            Assert.IsTrue(serial1.WriteBytes(buffertx));
+            Assert.That(serial1.WriteBytes(buffertx), Is.EqualTo(true));
 
             serial1.Close();
             Thread.Sleep(1000);
@@ -322,10 +322,10 @@ namespace DG.Serial.Test
             serial1.Open();
 
             byte[] buffertx1 = DGSerialHelper.StringToBytes("Test1");
-            Assert.IsTrue(serial1.WriteBytes(buffertx1));
+            Assert.That(serial1.WriteBytes(buffertx1), Is.EqualTo(true));
 
             byte[] buffertx2 = DGSerialHelper.StringToBytes("Test1");
-            Assert.IsFalse(serial1.WriteBytes(buffertx2));
+            Assert.That(serial1.WriteBytes(buffertx2), Is.EqualTo(false));
 
             serial1.Close();
         }
@@ -340,11 +340,11 @@ namespace DG.Serial.Test
             serial2.Open();
 
             byte[] buffertx1 = new byte[serial1.Get().ReadBufferSize];
-            Assert.IsTrue(serial1.WriteBytes(buffertx1));
+            Assert.That(serial1.WriteBytes(buffertx1), Is.EqualTo(true));
             byte[] bufferrx1 = serial2.ReadBytes();
 
             byte[] buffertx2 = new byte[serial1.Get().ReadBufferSize - 5];
-            Assert.IsTrue(serial1.WriteBytes(buffertx2));
+            Assert.That(serial1.WriteBytes(buffertx2), Is.EqualTo(true));
             byte[] bufferrx2 = serial2.ReadBytes();
 
             serial1.Close();
