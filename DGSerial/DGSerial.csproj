@@ -5,10 +5,10 @@
     <RootNamespace>DG.Serial</RootNamespace>
     <GenerateAssemblyInfo>true</GenerateAssemblyInfo>
     <AssemblyName>DGSerial</AssemblyName>
-    <Version>1.0.30113.8</Version>
-    <AssemblyVersion>1.0.30113.8</AssemblyVersion>
-    <FileVersion>1.0.30113.8</FileVersion>
-    <PackageVersion>1.0.30113.8</PackageVersion>
+    <Version>1.0.32420.8</Version>
+    <AssemblyVersion>1.0.32420.8</AssemblyVersion>
+    <FileVersion>1.0.32420.8</FileVersion>
+    <PackageVersion>1.0.32420.8</PackageVersion>
     <Title>DGSerial</Title>
     <Description>Serial Port helper library for .NET</Description>
     <Product>DGSerial</Product>
@@ -28,7 +28,7 @@
     <RepositoryType>git</RepositoryType>
   </PropertyGroup>
   <ItemGroup Condition="'$(TargetFramework)' == 'net40'">
-    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies.net40" Version="1.0.3" PrivateAssets="All"/>
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies.net40" Version="1.0.3" PrivateAssets="All" />
   </ItemGroup>
   <ItemGroup>
     <None Include="..\License\LICENSE">
