@@ -5,10 +5,10 @@
     <RootNamespace>DG.Serial</RootNamespace>
     <GenerateAssemblyInfo>true</GenerateAssemblyInfo>
     <AssemblyName>DGSerial</AssemblyName>
-    <Version>1.0.32421.9</Version>
-    <AssemblyVersion>1.0.32421.9</AssemblyVersion>
-    <FileVersion>1.0.32421.9</FileVersion>
-    <PackageVersion>1.0.32421.9</PackageVersion>
+    <Version>1.0.32422.9</Version>
+    <AssemblyVersion>1.0.32422.9</AssemblyVersion>
+    <FileVersion>1.0.32422.9</FileVersion>
+    <PackageVersion>1.0.32422.9</PackageVersion>
     <Title>DGSerial</Title>
     <Description>Serial Port helper library for .NET</Description>
     <Product>DGSerial</Product>
